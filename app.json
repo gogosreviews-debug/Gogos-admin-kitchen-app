@@ -4,7 +4,7 @@
     "slug": "gogos-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "../public/icon.png",
+    "icon": "./public/icon.png",
     "scheme": "gogosapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -14,10 +14,11 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#7A1E2C",
-        "foregroundImage": "./assets/images/icon.png"
+        "foregroundImage": "./public/logo.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.gogosapp"
     },
     "web": {
       "output": "static",
@@ -28,7 +29,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./public/logo.png",
           "imageWidth": 250,
           "resizeMode": "contain",
           "backgroundColor": "#7A1E2C"
@@ -38,6 +39,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e2231c3d-ffe7-4378-948a-aaf305525975"
+      }
     }
   }
 }
