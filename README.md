@@ -10,10 +10,17 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Configure auth API URL
 
    ```bash
-   npx expo start
+   # create/update .env in this folder
+   EXPO_PUBLIC_AUTH_BASE_URL=https://gogos-backend-review.onrender.com/api/auth/
+   ```
+
+3. Start the app
+
+   ```bash
+   npm run start:8082
    ```
 
 In the output, you'll find options to open the app in a
